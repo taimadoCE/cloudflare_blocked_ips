@@ -1,133 +1,288 @@
-# Exportación de IPs bloqueadas desde Cloudflare
+# cf-blocked-ips
 
-Este repositorio contiene una automatización que consulta periódicamente los **eventos de seguridad de Cloudflare** de un dominio concreto y publica, de forma actualizada, las direcciones IP que Cloudflare ha bloqueado o desafiado.
+Cloudflare Worker que exporta periódicamente las IP bloqueadas o desafiadas por el firewall de Cloudflare y las guarda en un repositorio de GitHub.
 
-El objetivo es disponer de un histórico operativo y auditable de las IP detectadas por las protecciones de Cloudflare —incluidas las reglas personalizadas y los mecanismos automáticos de detección de Cloudflare—, sin necesidad de acceder manualmente al panel de Cloudflare.
+Sustituye a un GitHub Action equivalente: el mismo resultado, pero ejecutado en Cloudflare mediante un Cron Trigger.
 
 ## Qué hace
 
-Un GitHub Action se ejecuta de forma programada y realiza estos pasos:
+1. Consulta la API GraphQL de Cloudflare (`firewallEventsAdaptive`) y obtiene los eventos de los últimos 7 días con acción `block`, `challenge`, `managed_challenge` o `js_challenge` (máximo 10 000 eventos).
+2. Genera dos archivos:
+   - `blocked-ips.json`: eventos completos (acción, ASN, país, IP, fecha, origen y user agent).
+   - `blocked-ips.txt`: lista de IP únicas y ordenadas, una por línea.
+3. Los sube al repositorio mediante la API de GitHub (Contents API). Si el contenido no ha cambiado, no crea commit.
 
-1. Consulta la API GraphQL de Cloudflare para obtener los eventos de seguridad recientes de la zona configurada.
-2. Filtra los eventos con acciones de bloqueo o desafío, como `block`, `challenge`, `managed_challenge` y `js_challenge`.
-3. Extrae las direcciones IP implicadas y elimina duplicados.
-4. Genera o actualiza dos archivos:
-   - `blocked-ips.txt`: una IP por línea.
-   - `blocked-ips.json`: detalle de los eventos, con fecha, acción, país, ASN, origen de la regla y user agent, si están disponibles.
-5. Si hay cambios, realiza un commit y lo publica en este repositorio.
+## Programación
 
-Cloudflare expone estos datos mediante el dataset `firewallEventsAdaptive` de su API GraphQL, el mismo que alimenta la vista **Security Events** del panel. [Cloudflare Docs: Security Events y GraphQL Analytics]
+El Worker se ejecuta a las **03:00 y 15:00 (hora de Madrid)**.
 
-## Archivos generados
+Los Cron Triggers de Cloudflare usan siempre UTC, y la hora de Madrid cambia entre UTC+1 (invierno) y UTC+2 (verano). Para cubrir ambos casos:
 
-| Archivo | Contenido |
-|---|---|
-| `blocked-ips.txt` | Lista deduplicada de direcciones IP, una por línea. |
-| `blocked-ips.json` | Registro detallado de los eventos de seguridad de los últimos 7 días. |
-| `.github/workflows/cloudflare-blocked-ips.yml` | Definición del workflow de GitHub Actions. |
+- El cron se configura en las cuatro horas posibles: `0 1,2,13,14 * * *`.
+- El código comprueba la hora actual en `Europe/Madrid` y solo continúa si es `03` o `15`. En el resto de disparos termina sin hacer nada.
 
-El archivo `.txt` está pensado para usos operativos sencillos, por ejemplo como base para listas de bloqueo en un cortafuegos. El `.json` conserva el contexto de cada evento y facilita su análisis posterior.
+## Requisitos
 
-## Configuración previa
+- Cuenta de Cloudflare con una zona (dominio) activa.
+- Node.js y npm.
+- Un repositorio de GitHub donde guardar los archivos.
 
-### 1. Token de Cloudflare
+## Tokens necesarios
 
-Crea un token personalizado en Cloudflare con estos permisos:
+### Token de Cloudflare
 
-```text
-Analytics & Logs > Zone Analytics > Read
+Dashboard → My Profile → API Tokens → Create Token → Create Custom Token:
+
+- Permisos: `Zone` → `Analytics` → `Read`.
+- Zone Resources: `Include` → `Specific zone` → tu dominio.
+- No filtres por IP de cliente (los Workers salen desde IP variables).
+
+Si la consulta devuelve un error de autorización, añade `Zone` → `Firewall Services` → `Read`.
+
+Comprobar el token:
+
+```bash
+curl -s https://api.cloudflare.com/client/v4/user/tokens/verify \
+  -H "Authorization: Bearer <CF_API_TOKEN>"
 ```
 
-En **Zone Resources**, limita el acceso a:
+El **Zone ID** está en el dashboard → tu dominio → Overview → columna derecha → sección API.
 
-```text
-Incluir > Dominio específico > tudominio.com
-```
+### Token de GitHub
 
-No es necesario conceder permisos de edición de DNS, WAF, reglas de firewall, certificados ni configuración de Cloudflare. El token debe tener el menor alcance posible.
+Settings → Developer settings → Fine-grained tokens → Generate new token:
 
-### 2. Secretos de GitHub
+- Repository access: solo el repositorio de destino.
+- Permisos: `Contents` → `Read and write`.
 
-En el repositorio, ve a:
+## Configuración
 
-```text
-Settings > Secrets and variables > Actions > New repository secret
-```
+`Cloudflare/wrangler.jsonc`:
 
-Crea estos dos secretos:
-
-| Nombre del secreto | Valor |
-|---|---|
-| `CLOUDFLARE_API_TOKEN` | Token de API de Cloudflare |
-| `CLOUDFLARE_ZONE_ID` | Zone ID del dominio |
-
-Los secretos de GitHub Actions son variables cifradas que solo pueden leer los workflows que las referencian explícitamente. No deben incluirse en el código, en archivos de configuración ni en mensajes de commit. [GitHub Docs: Using secrets in GitHub Actions]
-
-## Ejecución
-
-El workflow está configurado para ejecutarse:
-
-- Automáticamente cada día a las 06:01 y a las 18:01 hora de Madrid.
-- Manualmente desde la pestaña **Actions**, mediante **Run workflow**.
-
-También puede modificarse la programación en la sección `schedule` del workflow:
-
-```yaml
-schedule:
-  - cron: "1 6 * * *"
-```
-
-## Ejemplo de salida
-
-`blocked-ips.txt`:
-
-```text
-203.0.113.45
-198.51.100.23
-192.0.2.87
-```
-
-`blocked-ips.json`:
-
-```json
-[
-  {
-    "action": "block",
-    "clientIP": "203.0.113.45",
-    "clientCountryName": "US",
-    "clientAsn": 64512,
-    "source": "custom_rules",
-    "datetime": "2026-11-21T18:30:00Z"
+```jsonc
+{
+  "name": "cf-blocked-ips",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "triggers": {
+    "crons": ["0 1,2,13,14 * * *"]
+  },
+  "vars": {
+    "GH_REPO": "<usuario>/<repositorio>",
+    "GH_BRANCH": "main"
   }
-]
+}
 ```
 
-## Interpretación de los datos
+`workers_dev` y `preview_urls` en `false` desactivan las URL públicas del Worker. No son necesarias: el cron funciona sin ellas.
 
-Las IP incluidas no son necesariamente direcciones bloqueadas de forma permanente. Representan IP que Cloudflare registró en un evento de seguridad con una acción de bloqueo o desafío durante el periodo consultado.
+### Variables y secretos
 
-Por ello, antes de usar la lista para bloquear direcciones en otro sistema, conviene revisar:
+| Nombre | Tipo | Descripción |
+|---|---|---|
+| `GH_REPO` | variable | Repositorio de destino, formato `usuario/repositorio` |
+| `GH_BRANCH` | variable | Rama donde se hacen los commits |
+| `CF_API_TOKEN` | secreto | Token de Cloudflare |
+| `CF_ZONE_ID` | secreto | ID de la zona |
+| `GH_TOKEN` | secreto | Token de GitHub |
+| `SKIP_HOUR_CHECK` | solo local | Si vale `1`, ignora la comprobación de hora (para pruebas) |
 
-- La acción aplicada por Cloudflare.
-- La antigüedad del evento.
-- El origen del bloqueo: regla personalizada, nivel de seguridad, límite de peticiones, etc.
-- La posibilidad de falsos positivos, especialmente si la IP corresponde a un proveedor de VPN, proxy, CDN o servicio compartido.
+Crear los secretos en producción:
 
-## Privacidad y seguridad
+```bash
+npx wrangler login
+npx wrangler secret put CF_API_TOKEN
+npx wrangler secret put CF_ZONE_ID
+npx wrangler secret put GH_TOKEN
+npx wrangler secret list
+```
 
-- Mantén el repositorio en **privado** si no deseas publicar IP, países, ASN, rutas solicitadas ni user agents.
-- Si el repositorio es público, considera publicar únicamente `blocked-ips.txt`, sin metadatos adicionales.
-- No subas nunca el token de Cloudflare ni el Zone ID a un archivo del repositorio.
-- Si sospechas que el token se ha filtrado, revócalo desde Cloudflare y genera uno nuevo.
-- Revisa periódicamente los permisos del token y elimínalo si deja de ser necesario.
+## Código del Worker
 
-## Limitaciones
+`Cloudflare/src/index.js`:
 
-- La exportación depende de la retención y disponibilidad de los datos de analítica asociados al plan de Cloudflare.
-- Los eventos de seguridad pueden estar muestreados o limitados según el plan y el intervalo consultado.
-- El listado es histórico: una IP puede aparecer por un evento antiguo aunque ya no esté siendo bloqueada actualmente.
-- Si necesitas una lista estable de IP bloqueadas de forma explícita, es preferible mantener una **Custom List** en Cloudflare y exportarla mediante su API.
+```js
+export default {
+  async scheduled(controller, env, ctx) {
+    ctx.waitUntil(run(env));
+  },
+  async fetch() {
+    return new Response("ok");
+  },
+};
 
-## Licencia
+async function run(env) {
+  // Solo ejecutar a las 03:00 y 15:00 hora de Madrid
+  if (env.SKIP_HOUR_CHECK !== "1") {
+    const h = new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Europe/Madrid",
+      hour: "2-digit",
+      hourCycle: "h23",
+    }).format(new Date());
+    if (!["03", "15"].includes(h)) return;
+  }
 
-Este proyecto puede utilizarse y adaptarse libremente para fines personales o internos. Añade aquí la licencia que prefieras si planeas compartirlo públicamente.
+  const end = new Date();
+  const start = new Date(end.getTime() - 7 * 24 * 3600 * 1000);
+
+  const query = `
+    query BlockedIPs($zoneTag: String!, $since: Time!, $until: Time!) {
+      viewer {
+        zones(filter: { zoneTag: $zoneTag }) {
+          firewallEventsAdaptive(
+            filter: {
+              datetime_geq: $since
+              datetime_leq: $until
+              action_in: ["block", "challenge", "managed_challenge", "js_challenge"]
+            }
+            limit: 10000
+            orderBy: [datetime_DESC]
+          ) {
+            action
+            clientAsn
+            clientCountryName
+            clientIP
+            datetime
+            source
+            userAgent
+          }
+        }
+      }
+    }`;
+
+  const res = await fetch("https://api.cloudflare.com/client/v4/graphql", {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${env.CF_API_TOKEN}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      query,
+      variables: {
+        zoneTag: env.CF_ZONE_ID,
+        since: start.toISOString(),
+        until: end.toISOString(),
+      },
+    }),
+  });
+  const data = await res.json();
+  if (data.errors) throw new Error(JSON.stringify(data.errors));
+
+  const events = data.data.viewer.zones[0].firewallEventsAdaptive;
+  const ips = [...new Set(events.map((e) => e.clientIP).filter(Boolean))].sort();
+
+  const msg = `Actualizar IP bloqueadas: ${end.toISOString().slice(0, 10)}`;
+  await putFile(env, "blocked-ips.json", JSON.stringify(events, null, 2), msg);
+  await putFile(env, "blocked-ips.txt", ips.length ? ips.join("\n") + "\n" : "", msg);
+}
+
+// Codifica texto UTF-8 en base64 (requerido por la API de GitHub)
+const b64 = (s) => {
+  let bin = "";
+  for (const x of new TextEncoder().encode(s)) bin += String.fromCharCode(x);
+  return btoa(bin);
+};
+
+// Crea o actualiza un archivo en el repositorio; no hace commit si no hay cambios
+async function putFile(env, path, content, message) {
+  const url = `https://api.github.com/repos/${env.GH_REPO}/contents/${path}`;
+  const headers = {
+    Authorization: `Bearer ${env.GH_TOKEN}`,
+    Accept: "application/vnd.github+json",
+    "User-Agent": "cf-blocked-ips-worker",
+  };
+  const encoded = b64(content);
+
+  let sha;
+  const cur = await fetch(`${url}?ref=${env.GH_BRANCH}`, { headers });
+  if (cur.ok) {
+    const j = await cur.json();
+    sha = j.sha;
+    if (j.content && j.content.replace(/\n/g, "") === encoded) return; // sin cambios
+  }
+
+  const put = await fetch(url, {
+    method: "PUT",
+    headers,
+    body: JSON.stringify({ message, content: encoded, sha, branch: env.GH_BRANCH }),
+  });
+  if (!put.ok) throw new Error(`GitHub ${path}: ${put.status} ${await put.text()}`);
+}
+```
+
+Los archivos `blocked-ips.json` y `blocked-ips.txt` se escriben en la **raíz del repositorio**, no dentro de `Cloudflare/`. Para cambiar la ubicación, modifica el `path` en las dos llamadas a `putFile` (por ejemplo, `"data/blocked-ips.txt"`).
+
+## Desarrollo local
+
+Todos los comandos de `npx wrangler ...` se ejecutan desde la carpeta `Cloudflare/`.
+
+Crear `Cloudflare/.dev.vars` (no debe subirse al repositorio; comprueba que está en `.gitignore`):
+
+```
+CF_API_TOKEN=...
+CF_ZONE_ID=...
+GH_TOKEN=...
+SKIP_HOUR_CHECK=1
+```
+
+Lanzar el Worker y disparar el cron manualmente:
+
+```bash
+npx wrangler dev --test-scheduled
+# en otra terminal:
+curl "http://localhost:8787/__scheduled"
+```
+
+La respuesta `200 OK` solo indica que el handler se disparó; el trabajo real corre en segundo plano. Comprueba la terminal de `wrangler dev` por si hay errores y el repositorio por los nuevos commits. Para no tocar la rama principal durante las pruebas, puedes poner temporalmente `GH_BRANCH` en una rama de prueba.
+
+## Despliegue
+
+```bash
+npx wrangler deploy
+```
+
+Verificación:
+
+- Dashboard → Workers & Pages → el Worker → Settings → Triggers: debe aparecer el cron.
+- Observability → Logs: revisar las ejecuciones.
+- Disparar el cron a mano desde el dashboard solo hará algo si la hora actual en Madrid es 03:00 o 15:00; en producción no existe `SKIP_HOUR_CHECK`.
+
+## Migración desde GitHub Actions
+
+1. Desplegar el Worker y dejar el Action activo mientras tanto (ambos escriben los mismos archivos).
+2. Tras comprobar varias ejecuciones correctas del Worker, eliminar el workflow:
+
+```bash
+git rm .github/workflows/<workflow>.yml
+git commit -m "Eliminar action, sustituido por Worker"
+git push
+```
+
+## Problemas habituales
+
+| Síntoma | Causa probable |
+|---|---|
+| `InvalidSymbol` en `wrangler.jsonc` | Se pegó sintaxis TOML en un archivo JSON |
+| `InvalidCharacter` en `wrangler.jsonc` | Espacios o caracteres invisibles dentro de un valor. Buscar con `grep -nP '[^\x00-\x7F]' wrangler.jsonc` |
+| `GitHub ...: 404` | `GH_REPO` o `GH_BRANCH` incorrectos, o el token sin acceso al repositorio |
+| `GitHub ...: 401/403` | Al token de GitHub le falta `Contents: Read and write` |
+| Error `authz` de GraphQL | Zone ID incorrecto o falta permiso en el token de Cloudflare |
+| Sin errores ni commits (local) | Falta `SKIP_HOUR_CHECK=1` en `.dev.vars` |
+
+## Estructura
+
+```
+.
+├── Cloudflare/
+│   ├── src/
+│   │   └── index.js        # Lógica del Worker (handler scheduled)
+│   ├── wrangler.jsonc      # Configuración y cron
+│   ├── package.json        # Generado por la plantilla de Cloudflare
+│   ├── .gitignore          # Debe incluir .dev.vars y node_modules
+│   └── .dev.vars           # Secretos locales (no versionar)
+├── blocked-ips.json        # Generado por el Worker
+├── blocked-ips.txt         # Generado por el Worker
+└── README.md
+```
