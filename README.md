@@ -93,6 +93,9 @@ Settings → Developer settings → Fine-grained tokens → Generate new token:
 ```
 
 `workers_dev` y `preview_urls` en `false` desactivan las URL públicas del Worker. No son necesarias: el cron funciona sin ellas.
+Con `logs` activado verás cada ejecución del cron en el dashboard: Worker → Observability → Logs. Útil para confirmar las 03:00 y 15:00 y ver errores `(throw new Error(...))`.
+Con 4 disparos al día, el volumen de logs es mínimo, así que `head_sampling_rate: 1` (100 %) no es problema.
+Los disparos de las 01:00/02:00/13:00/14:00 que no corresponden quedarán registrados como invocaciones sin más salida; es normal.
 
 ### Variables y secretos
 
