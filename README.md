@@ -72,6 +72,22 @@ Settings → Developer settings → Fine-grained tokens → Generate new token:
   "vars": {
     "GH_REPO": "<usuario>/<repositorio>",
     "GH_BRANCH": "main"
+  },
+  "observability": {
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "invocation_logs": true,
+      "persist": true
+    },
+    "traces": {
+      "enabled": false,
+      "head_sampling_rate": 1,
+      "persist": true
+    },
+    "issue_detection": {
+      "enabled": false
+    }
   }
 }
 ```
