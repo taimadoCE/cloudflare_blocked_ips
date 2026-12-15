@@ -1,4 +1,4 @@
-# cf-blocked-ips
+# cloudflare_blocked_ips
 
 Cloudflare Worker que exporta periódicamente las IP bloqueadas o desafiadas por el firewall de Cloudflare y las guarda en un repositorio de GitHub.
 
