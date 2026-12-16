@@ -1,8 +1,8 @@
-# cloudflare_blocked_ips
+# Cloudflare blocked IPs (IPv4 & IPv6)
 
 Cloudflare Worker que exporta periódicamente las IP bloqueadas o desafiadas por el firewall de Cloudflare y las guarda en un repositorio de GitHub.
 
-Sustituye a un GitHub Action equivalente: el mismo resultado, pero ejecutado en Cloudflare mediante un Cron Trigger.
+Ejecutado en Cloudflare mediante un Cron Trigger.
 
 ## Qué hace
 
