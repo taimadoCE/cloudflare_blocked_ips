@@ -1,4 +1,4 @@
-# Cloudflare blocked IPs (IPv4 & IPv6)
+# Cloudflare blocked IP (IPv4 & IPv6)
 
 Cloudflare Worker que exporta periódicamente las IP bloqueadas o desafiadas por el firewall de Cloudflare y las guarda en un repositorio de GitHub.
 
