@@ -1,6 +1,132 @@
 [
   {
     "action": "managed_challenge",
+    "clientAsn": "206092",
+    "clientCountryName": "US",
+    "clientIP": "45.92.229.212",
+    "datetime": "2026-12-24T07:49:55Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Version/17.0 Safari/605.1.15"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "132203",
+    "clientCountryName": "SG",
+    "clientIP": "43.134.62.67",
+    "datetime": "2026-12-24T07:09:07Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "206092",
+    "clientCountryName": "US",
+    "clientIP": "147.90.16.26",
+    "datetime": "2026-12-24T07:08:54Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "132203",
+    "clientCountryName": "US",
+    "clientIP": "43.166.251.233",
+    "datetime": "2026-12-24T05:41:52Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "206092",
+    "clientCountryName": "US",
+    "clientIP": "63.135.161.122",
+    "datetime": "2026-12-24T03:09:27Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/129.0.0.0 Safari/537.36"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "14618",
+    "clientCountryName": "US",
+    "clientIP": "34.205.203.242",
+    "datetime": "2026-12-24T02:28:45Z",
+    "source": "botFight",
+    "userAgent": "Mozilla/5.0 (compatible; AI-Ark-site-check/0.1; home page only)"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "269663",
+    "clientCountryName": "BR",
+    "clientIP": "45.190.159.245",
+    "datetime": "2026-12-24T01:35:52Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "328961",
+    "clientCountryName": "ZA",
+    "clientIP": "102.217.243.101",
+    "datetime": "2026-12-24T01:35:50Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "44559",
+    "clientCountryName": "HK",
+    "clientIP": "156.243.227.2",
+    "datetime": "2026-12-24T01:11:08Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "44559",
+    "clientCountryName": "HK",
+    "clientIP": "156.243.232.216",
+    "datetime": "2026-12-24T01:11:06Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "44559",
+    "clientCountryName": "HK",
+    "clientIP": "156.243.227.2",
+    "datetime": "2026-12-24T01:11:03Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "45090",
+    "clientCountryName": "CN",
+    "clientIP": "139.155.126.16",
+    "datetime": "2026-12-24T00:56:08Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "15169",
+    "clientCountryName": "US",
+    "clientIP": "66.249.66.72",
+    "datetime": "2026-12-24T00:45:55Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "31898",
+    "clientCountryName": "US",
+    "clientIP": "144.24.55.68",
+    "datetime": "2026-12-24T00:25:15Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 (compatible; Epochal-Search/1.0; +https://crawler.epochal.com)"
+  },
+  {
+    "action": "managed_challenge",
     "clientAsn": "8075",
     "clientCountryName": "BR",
     "clientIP": "20.226.33.237",
@@ -29671,959 +29797,5 @@
     "datetime": "2026-12-17T08:48:19Z",
     "source": "firewallCustom",
     "userAgent": "Go-http-client/1.1"
-  },
-  {
-    "action": "block",
-    "clientAsn": "45090",
-    "clientCountryName": "CN",
-    "clientIP": "192.144.133.168",
-    "datetime": "2026-12-17T06:38:16Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:09Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:08Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:08Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:08Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:08Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:08Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:08Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:08Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:08Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:08Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:08Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:08Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:08Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "US",
-    "clientIP": "35.190.173.182",
-    "datetime": "2026-12-17T06:28:08Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "9121",
-    "clientCountryName": "TR",
-    "clientIP": "212.156.70.154",
-    "datetime": "2026-12-17T05:16:21Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:46Z",
-    "source": "botFight",
-    "userAgent": "undici"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:46Z",
-    "source": "botFight",
-    "userAgent": "undici"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:46Z",
-    "source": "botFight",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:46Z",
-    "source": "botFight",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:46Z",
-    "source": "botFight",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:46Z",
-    "source": "botFight",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:46Z",
-    "source": "botFight",
-    "userAgent": "undici"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:46Z",
-    "source": "botFight",
-    "userAgent": "undici"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:45Z",
-    "source": "botFight",
-    "userAgent": "undici"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:45Z",
-    "source": "botFight",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:45Z",
-    "source": "botFight",
-    "userAgent": "undici"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:45Z",
-    "source": "botFight",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:45Z",
-    "source": "botFight",
-    "userAgent": "undici"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:45Z",
-    "source": "botFight",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:45Z",
-    "source": "botFight",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:45Z",
-    "source": "botFight",
-    "userAgent": "undici"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:45Z",
-    "source": "botFight",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:45Z",
-    "source": "botFight",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:45Z",
-    "source": "botFight",
-    "userAgent": "undici"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:45Z",
-    "source": "botFight",
-    "userAgent": "undici"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:45Z",
-    "source": "botFight",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:45Z",
-    "source": "botFight",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:45Z",
-    "source": "botFight",
-    "userAgent": "undici"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "16276",
-    "clientCountryName": "DE",
-    "clientIP": "2001:41d0:701:1100::a331",
-    "datetime": "2026-12-17T05:11:45Z",
-    "source": "botFight",
-    "userAgent": "undici"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396356",
-    "clientCountryName": "US",
-    "clientIP": "136.144.43.86",
-    "datetime": "2026-12-17T01:40:58Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; rv:143.0) Gecko/20100101 Firefox/143.0"
-  },
-  {
-    "action": "block",
-    "clientAsn": "132203",
-    "clientCountryName": "SG",
-    "clientIP": "43.134.78.217",
-    "datetime": "2026-12-17T01:39:04Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1"
-  },
-  {
-    "action": "block",
-    "clientAsn": "32934",
-    "clientCountryName": "US",
-    "clientIP": "2a03:2880:10ff:46::",
-    "datetime": "2026-12-17T01:05:37Z",
-    "source": "firewallCustom",
-    "userAgent": "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "SG",
-    "clientIP": "34.21.239.109",
-    "datetime": "2026-12-17T00:50:56Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36"
   }
 ]
