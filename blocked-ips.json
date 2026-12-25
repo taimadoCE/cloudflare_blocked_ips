@@ -1,6 +1,1095 @@
 [
   {
     "action": "managed_challenge",
+    "clientAsn": "132203",
+    "clientCountryName": "SG",
+    "clientIP": "43.159.34.167",
+    "datetime": "2026-12-24T22:24:01Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "396982",
+    "clientCountryName": "US",
+    "clientIP": "34.138.213.171",
+    "datetime": "2026-12-24T22:19:10Z",
+    "source": "firewallCustom",
+    "userAgent": "bissa-nemesiis/1.0"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "31898",
+    "clientCountryName": "US",
+    "clientIP": "144.24.14.84",
+    "datetime": "2026-12-24T22:06:43Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 (compatible; Epochal-Search/1.0; +https://crawler.epochal.com)"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "14061",
+    "clientCountryName": "SG",
+    "clientIP": "209.97.175.85",
+    "datetime": "2026-12-24T21:39:55Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "14061",
+    "clientCountryName": "SG",
+    "clientIP": "209.97.175.85",
+    "datetime": "2026-12-24T21:39:46Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "206092",
+    "clientCountryName": "US",
+    "clientIP": "173.239.211.54",
+    "datetime": "2026-12-24T20:44:01Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "396982",
+    "clientCountryName": "US",
+    "clientIP": "147.185.132.25",
+    "datetime": "2026-12-24T20:39:41Z",
+    "source": "firewallCustom",
+    "userAgent": "Hello from Palo Alto Networks, find out more about our scans in https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "396982",
+    "clientCountryName": "TW",
+    "clientIP": "198.235.24.40",
+    "datetime": "2026-12-24T20:21:17Z",
+    "source": "firewallCustom",
+    "userAgent": "Hello from Palo Alto Networks, find out more about our scans in https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "52.167.144.238",
+    "datetime": "2026-12-24T20:20:00Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "52.167.144.54",
+    "datetime": "2026-12-24T20:18:54Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:11:32Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:11:19Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:11:12Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:11:00Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:10:57Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:10:49Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:10:41Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:10:34Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:10:22Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:10:18Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:10:13Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:09:59Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:09:58Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:09:51Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:09:38Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:09:34Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:09:26Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:09:19Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:07:57Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:07:42Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:07:24Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:07:18Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:07:11Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:07:02Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:06:54Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:06:48Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:06:41Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:06:35Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:06:29Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:06:26Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:06:17Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:06:12Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:06:06Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:05:14Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:04:03Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:04:02Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:04:01Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:03:54Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:03:47Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:03:43Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:03:37Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "US",
+    "clientIP": "128.203.188.241",
+    "datetime": "2026-12-24T20:03:21Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "45102",
+    "clientCountryName": "HK",
+    "clientIP": "8.217.145.188",
+    "datetime": "2026-12-24T19:48:24Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "396982",
+    "clientCountryName": "US",
+    "clientIP": "34.73.155.12",
+    "datetime": "2026-12-24T19:12:37Z",
+    "source": "firewallCustom",
+    "userAgent": "bissa-nemesiis/1.0"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "31898",
+    "clientCountryName": "US",
+    "clientIP": "129.153.214.149",
+    "datetime": "2026-12-24T18:59:13Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.85 Safari/537.36"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "15169",
+    "clientCountryName": "US",
+    "clientIP": "66.249.66.65",
+    "datetime": "2026-12-24T18:54:02Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "15169",
+    "clientCountryName": "US",
+    "clientIP": "66.249.66.66",
+    "datetime": "2026-12-24T18:54:01Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+  },
+  {
+    "action": "block",
+    "clientAsn": "31898",
+    "clientCountryName": "JP",
+    "clientIP": "168.110.34.233",
+    "datetime": "2026-12-24T18:24:50Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.85 Safari/537.36"
+  },
+  {
+    "action": "block",
+    "clientAsn": "31898",
+    "clientCountryName": "DE",
+    "clientIP": "130.61.178.110",
+    "datetime": "2026-12-24T17:23:33Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.85 Safari/537.36"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "396982",
+    "clientCountryName": "US",
+    "clientIP": "216.25.90.7",
+    "datetime": "2026-12-24T16:53:58Z",
+    "source": "firewallCustom",
+    "userAgent": "Hello from Palo Alto Networks, find out more about our scans in https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity"
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:46:39Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:46:36Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:46:21Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:45:09Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:45:09Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:44:48Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:44:48Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:44:33Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:44:18Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:44:17Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:44:01Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:44:01Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:44:01Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:43:58Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:43:57Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:43:30Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:43:23Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:43:20Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:42:27Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:42:19Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:41:56Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:41:41Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:41:14Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:40:47Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:40:26Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:40:19Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:39:22Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:39:07Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:38:51Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:38:24Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:38:17Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:38:17Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:38:10Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:37:35Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:37:32Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:37:12Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:36:57Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:36:50Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:36:22Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:36:07Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:36:04Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:35:49Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:35:34Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:35:13Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:34:49Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:34:48Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:34:48Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:34:21Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:34:20Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:34:20Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:34:05Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:33:50Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:33:50Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:33:34Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:33:31Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:33:30Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:33:15Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:33:14Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:32:54Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "8075",
+    "clientCountryName": "CH",
+    "clientIP": "51.103.139.63",
+    "datetime": "2026-12-24T16:32:53Z",
+    "source": "botFight",
+    "userAgent": ""
+  },
+  {
+    "action": "managed_challenge",
+    "clientAsn": "396982",
+    "clientCountryName": "US",
+    "clientIP": "160.79.106.93",
+    "datetime": "2026-12-24T16:14:53Z",
+    "source": "firewallCustom",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+  },
+  {
+    "action": "managed_challenge",
     "clientAsn": "13335",
     "clientCountryName": "US",
     "clientIP": "104.30.167.164",
@@ -29221,59 +30310,5 @@
     "datetime": "2026-12-18T01:03:20Z",
     "source": "firewallCustom",
     "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0"
-  },
-  {
-    "action": "block",
-    "clientAsn": "31898",
-    "clientCountryName": "SG",
-    "clientIP": "129.221.224.114",
-    "datetime": "2026-12-17T23:51:51Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.85 Safari/537.36"
-  },
-  {
-    "action": "block",
-    "clientAsn": "132203",
-    "clientCountryName": "BR",
-    "clientIP": "43.157.180.116",
-    "datetime": "2026-12-17T21:22:40Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1"
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "TW",
-    "clientIP": "198.235.24.103",
-    "datetime": "2026-12-17T20:32:33Z",
-    "source": "firewallCustom",
-    "userAgent": "Hello from Palo Alto Networks, find out more about our scans in https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity"
-  },
-  {
-    "action": "block",
-    "clientAsn": "132203",
-    "clientCountryName": "BR",
-    "clientIP": "43.157.181.189",
-    "datetime": "2026-12-17T19:04:28Z",
-    "source": "firewallCustom",
-    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1"
-  },
-  {
-    "action": "managed_challenge",
-    "clientAsn": "8075",
-    "clientCountryName": "MX",
-    "clientIP": "68.155.155.200",
-    "datetime": "2026-12-17T17:33:49Z",
-    "source": "botFight",
-    "userAgent": ""
-  },
-  {
-    "action": "block",
-    "clientAsn": "396982",
-    "clientCountryName": "BR",
-    "clientIP": "205.210.31.227",
-    "datetime": "2026-12-17T17:10:12Z",
-    "source": "firewallCustom",
-    "userAgent": "Hello from Palo Alto Networks, find out more about our scans in https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity"
   }
 ]
